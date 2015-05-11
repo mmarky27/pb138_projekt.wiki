@@ -13,3 +13,6 @@ Cílem projektu je vygenerovat odpovídající XML schema k existujícímu DTD. 
 
 ### Vedoucí projektu:
 RNDr. Filip Nguyen
+
+### Návrh aplikace:
+![](http://i.imgur.com/Gg5dtZR.png)
