@@ -6,8 +6,8 @@ Cílem projektu je vygenerovat odpovídající XML schema k existujícímu DTD. 
 
 ### Vývojáři:
 * Markéta Umlaufová - práce se soubory, wiki administrátor
-* Patrik Novák - parsování DTD, team leader
-* Jan Křenek - tvorba XML Schematu
+* Patrik Novák - tvorba XML Schematu, team leader
+* Jan Křenek - parsování DTD
 * Martin Golomb - unit testing
 
 
